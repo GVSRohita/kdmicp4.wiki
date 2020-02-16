@@ -31,7 +31,14 @@ Identifies the total number of data points available within the data set. Count 
 ## Code Snippets:
 The code snippets for the described Transformation and Actions is shown below:
 
+<img width="1080" alt="1" src="https://user-images.githubusercontent.com/22124420/74599844-2ebc8780-504e-11ea-95f7-18c130cf5f5c.PNG">
+
+<img width="1080" alt="2" src="https://user-images.githubusercontent.com/22124420/74599841-2d8b5a80-504e-11ea-8f45-1aa3938aa8b2.PNG">
+
 ## Output:
 The output for the given code is shown below:
 
+<img width="1080" alt="3" src="https://user-images.githubusercontent.com/22124420/74599842-2e23f100-504e-11ea-8b28-445cb3b9302b.PNG">
+
+<img width="1080" alt="4" src="https://user-images.githubusercontent.com/22124420/74599843-2e23f100-504e-11ea-81e8-257e0d944d1c.PNG">
  
